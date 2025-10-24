@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>电子合同生成系统</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-file-contract"></i> 电子合同生成系统</h1>
+            <p>快速生成具有法律效力的电子合同</p>
+        </header>
+
+        <main>
+            <!-- 用户信息表单 -->
+            <section id="form-section" class="form-section">
+                <div class="form-container">
+                    <h2><i class="fas fa-user-edit"></i> 填写个人信息</h2>
+                    <form id="user-form">
+                        <div class="form-group">
+                            <label for="name">
+                                <i class="fas fa-user"></i> 姓名
+                            </label>
+                            <input type="text" id="name" name="name" required placeholder="请输入您的真实姓名">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">
+                                <i class="fas fa-phone"></i> 手机号码
+                            </label>
+                            <input type="tel" id="phone" name="phone" required placeholder="请输入您的手机号码" pattern="[0-9]{11}">
+                        </div>
+                        
+                        
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-file-signature"></i> 生成电子合同
+                        </button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- 合同预览和签署区域 -->
+            <section id="contract-section" class="contract-section" style="display: none;">
+                <div class="contract-container">
+                    <h2><i class="fas fa-file-contract"></i> 电子合同</h2>
+                    
+                    <div class="contract-header">
+                        <div class="contract-info">
+                            <span class="contract-id">合同编号: <span id="contract-id"></span></span>
+                            <span class="contract-date">生成日期: <span id="contract-date"></span></span>
+                        </div>
+                    </div>
+                    
+                    <div class="contract-content" id="contract-content">
+                        <!-- 合同内容将在这里动态生成 -->
+                    </div>
+                    
+                    <div class="signature-section">
+                        <h3><i class="fas fa-signature"></i> 电子签章</h3>
+                        <div class="signature-area">
+                            <canvas id="signature-canvas" width="400" height="150"></canvas>
+                            <div class="signature-controls">
+                                <button id="clear-signature" class="btn-secondary">
+                                    <i class="fas fa-eraser"></i> 清除签名
+                                </button>
+                                <button id="save-signature" class="btn-secondary">
+                                    <i class="fas fa-save"></i> 保存签名
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="signature-info">
+                            <p><strong>签署人:</strong> <span id="signer-name"></span></p>
+                            <p><strong>签署时间:</strong> <span id="signature-time"></span></p>
+                        </div>
+                    </div>
+                    
+                    <div class="action-buttons">
+                        <button id="download-contract" class="btn-success">
+                            <i class="fas fa-download"></i> 下载合同
+                        </button>
+                        <button id="generate-new" class="btn-primary">
+                            <i class="fas fa-plus"></i> 生成新合同
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 电子合同生成系统. 本系统生成的合同具有法律效力.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

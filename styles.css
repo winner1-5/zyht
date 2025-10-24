@@ -1,0 +1,357 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Microsoft YaHei', 'PingFang SC', 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+    color: #2d5016;
+    background: linear-gradient(135deg, #e8f5e8 0%, #c8e6c9 100%);
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* 头部样式 */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #2d5016;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(45, 80, 22, 0.3);
+}
+
+header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* 表单区域样式 */
+.form-section {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+    overflow: hidden;
+}
+
+.form-container {
+    padding: 40px;
+}
+
+.form-container h2 {
+    color: #2d5016;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #2d5016;
+    font-size: 1rem;
+}
+
+.form-group label i {
+    margin-right: 8px;
+    color: #4caf50;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: #f7fafc;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #4caf50;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
+}
+
+/* 按钮样式 */
+.btn-primary {
+    background: linear-gradient(135deg, #4caf50 0%, #66bb6a 100%);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(76, 175, 80, 0.4);
+}
+
+.btn-secondary {
+    background: #e8f5e8;
+    color: #2d5016;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 5px;
+}
+
+.btn-secondary:hover {
+    background: #c8e6c9;
+    transform: translateY(-1px);
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #2e7d32 0%, #388e3c 100%);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 5px;
+}
+
+.btn-success:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(46, 125, 50, 0.4);
+}
+
+/* 合同区域样式 */
+.contract-section {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+    overflow: hidden;
+}
+
+.contract-container {
+    padding: 40px;
+}
+
+.contract-container h2 {
+    color: #2d5016;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+.contract-header {
+    background: #f1f8e9;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    border-left: 4px solid #4caf50;
+}
+
+.contract-info {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.contract-id,
+.contract-date {
+    font-weight: 600;
+    color: #2d5016;
+}
+
+/* 合同内容样式 */
+.contract-content {
+    background: #fafafa;
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    border: 1px solid #e2e8f0;
+    line-height: 1.8;
+}
+
+.contract-content h3 {
+    color: #2d5016;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.contract-content p {
+    margin-bottom: 15px;
+    color: #2d5016;
+}
+
+.contract-content .highlight {
+    background: #e8f5e8;
+    padding: 15px;
+    border-radius: 6px;
+    border-left: 4px solid #4caf50;
+    margin: 20px 0;
+}
+
+/* 签名区域样式 */
+.signature-section {
+    margin-bottom: 30px;
+}
+
+.signature-section h3 {
+    color: #2d5016;
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+}
+
+.signature-area {
+    background: #f1f8e9;
+    padding: 20px;
+    border-radius: 8px;
+    border: 2px dashed #4caf50;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#signature-canvas {
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    background: white;
+    cursor: crosshair;
+    margin-bottom: 15px;
+}
+
+.signature-controls {
+    margin-top: 15px;
+}
+
+.signature-info {
+    background: #e8f5e8;
+    padding: 15px;
+    border-radius: 6px;
+    border-left: 4px solid #4caf50;
+}
+
+.signature-info p {
+    margin-bottom: 8px;
+    color: #2d5016;
+}
+
+/* 操作按钮区域 */
+.action-buttons {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+}
+
+/* 页脚样式 */
+footer {
+    text-align: center;
+    color: #2d5016;
+    opacity: 0.8;
+    margin-top: 40px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    .form-container,
+    .contract-container {
+        padding: 20px;
+    }
+    
+    .contract-info {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    #signature-canvas {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+    }
+    
+    .action-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .btn-success,
+    .btn-primary {
+        width: 100%;
+    }
+}
+
+/* 动画效果 */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.form-section,
+.contract-section {
+    animation: fadeIn 0.6s ease-out;
+}
+
+/* 加载状态 */
+.loading {
+    position: relative;
+    pointer-events: none;
+}
+
+.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #4caf50;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
